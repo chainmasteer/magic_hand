@@ -108,21 +108,21 @@ async def generate_3d(
     texture_size: int = Form(default=2048, description="Texture resolution (1024, 2048, or 4096)"),
     
     # Sparse Structure params
-    ss_steps: int = Form(default=12, description="Sparse structure sampling steps"),
+    ss_steps: int = Form(default=24, description="Sparse structure sampling steps"),
     ss_guidance_strength: float = Form(default=7.5, description="Sparse structure guidance strength"),
     ss_guidance_rescale: float = Form(default=0.7, description="Sparse structure guidance rescale"),
     ss_rescale_t: float = Form(default=5.0, description="Sparse structure rescale t"),
     
     # Shape params
-    shape_steps: int = Form(default=12, description="Shape sampling steps"),
+    shape_steps: int = Form(default=24, description="Shape sampling steps"),
     shape_guidance_strength: float = Form(default=7.5, description="Shape guidance strength"),
     shape_guidance_rescale: float = Form(default=0.5, description="Shape guidance rescale"),
     shape_rescale_t: float = Form(default=3.0, description="Shape rescale t"),
     
     # Texture params
-    tex_steps: int = Form(default=12, description="Texture sampling steps"),
-    tex_guidance_strength: float = Form(default=1.0, description="Texture guidance strength"),
-    tex_guidance_rescale: float = Form(default=0.0, description="Texture guidance rescale"),
+    tex_steps: int = Form(default=24, description="Texture sampling steps"),
+    tex_guidance_strength: float = Form(default=10.0, description="Texture guidance strength"),
+    tex_guidance_rescale: float = Form(default=0.7, description="Texture guidance rescale"),
     tex_rescale_t: float = Form(default=3.0, description="Texture rescale t"),
     
     # Advanced mesh processing
