@@ -135,7 +135,7 @@ async def generate_3d(
     
     Returns a GLB file that can be viewed in 3D viewers or game engines.
     """
-    edit_prompt = "Show this object in  isometric diorama view and make sure it is fully visible. Turn background neutral solid color contrasting with an object. Make image lighter. Delete background details. Delete watermarks. Keep object colors. Sharpen image details"
+    edit_prompt = "Show this object in  isometric diorama view with solid background. Keep Object Colors. Make image lighter. Delete background details. Delete watermarks. Sharpen image details"
 
 
     t_start = time()
